@@ -1,0 +1,55 @@
+:root{
+  --container: 1100px;
+  --green-500: #27ae60;
+  --green-600: #219150;
+  --bg-soft: #f0faf4;
+  --muted: #6b6b6b;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:var(--bg-soft);color:#123;line-height:1.6}
+.container{max-width:var(--container);margin:0 auto;padding:0 1rem}
+
+/* header */
+.site-header{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.04);position:sticky;top:0;z-index:20}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.brand{font-weight:700;color:var(--green-600);text-decoration:none}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.main-nav a{text-decoration:none;color:#123;padding:.25rem .35rem;border-radius:4px}
+.main-nav a.active, .main-nav a:hover{background:rgba(39,174,96,0.12)}
+
+/* hero */
+.hero{padding:2.25rem 0;background:linear-gradient(135deg, rgba(39,174,96,0.08), rgba(52,152,219,0.04));}
+.hero h1{font-size:1.75rem;margin-bottom:.25rem}
+.lead{color:var(--muted);margin-top:.25rem}
+
+/* content */
+.content{padding:2rem 0}
+.policy-card{background:#fff;border-radius:12px;padding:1.25rem;margin-bottom:1rem;box-shadow:0 6px 18px rgba(18,37,34,0.06)}
+.policy-card h2{margin-top:0;color:var(--green-600)}
+.policy-card p, .policy-card ul{color:#2b3b36}
+.policy-card ul{padding-left:1.1rem}
+.policy-card li{margin-bottom:.4rem}
+
+/* special contact card */
+.contact-card p{margin:.4rem 0}
+.contact-card a{color:var(--green-600);text-decoration:none}
+.contact-card a:hover{text-decoration:underline}
+
+/* last updated */
+.updated{color:var(--muted);font-size:.9rem;margin-top:1rem}
+
+/* footer */
+.site-footer{background:#fff;border-top:1px solid #efefef;padding:1rem 0;margin-top:2rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+
+/* responsive */
+@media (max-width:900px){
+  .header-inner{flex-direction:column;gap:.5rem;align-items:flex-start}
+  .main-nav ul{flex-wrap:wrap}
+}
+@media (max-width:600px){
+  .main-nav{display:none}
+  .nav-toggle{display:block}
+  .policy-card{padding:1rem}
+}
